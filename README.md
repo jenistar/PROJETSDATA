@@ -37,10 +37,9 @@ Je travaille notamment avec **SQL, Python et Power BI**, de la collecte et du ne
 
 Étude de cas Data Analyst portant sur l'analyse de **291 835 mouvements financiers** sur trois années.
 
-**Aperçu du Dashboard :**
+### 📊 Aperçu du Dashboard Power BI
 
-![Dashboard Power BI - Abeille Assurances](assets/abeille-assurances-dashboard.png)
-
+![Dashboard Abeille Assurances](dashboard.png)
 **Objectifs et réalisations :**
 - Nettoyage et fiabilisation des données avec Power Query.
 - Création d'indicateurs KPI avec DAX : production, collecte nette, taux UC et taux de rachat.
