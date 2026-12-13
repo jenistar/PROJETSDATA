@@ -39,7 +39,9 @@ Je travaille notamment avec **SQL, Python et Power BI**, de la collecte et du ne
 
 **Aperçu du Dashboard :**
 
-![Dashboard Power BI - Abeille Assurances](assets/abeille-assurances-dashboard.png)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/jenistar/PROJETSDATA/main/assets/abeille-assurances-dashboard.png" alt="Dashboard Power BI - Abeille Assurances" width="100%">
+</p>
 
 **Objectifs et réalisations :**
 - Nettoyage et fiabilisation des données avec Power Query.
