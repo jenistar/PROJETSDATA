@@ -10,7 +10,7 @@ Mon objectif : transformer des données brutes en informations exploitables grâ
 
 Je travaille notamment avec **SQL, Python et Power BI**, de la collecte et du nettoyage des données jusqu'à la création de KPI, de tableaux de bord et de recommandations métier.
 
-🔎 **À la recherche d'un stage de 3 à 6 mois en Data Analyst / BI Analyst.**
+🔎 **À la recherche d'un stage de 4 à 6 mois  pour l'année scolaire 2026-2027 et d'une alternance pour l'année scolaire 2027-2028 en Data Analyst/ BI Analyst.**
 
 ---
 
@@ -161,7 +161,7 @@ Projet collaboratif autour d'une application de gestion de stock avec interfaces
 
 ## 🤝 Let's Connect!
 
-Je suis ouverte aux opportunités de stage, aux collaborations autour de projets Data et aux échanges avec des professionnels de l'écosystème Data.
+Je suis ouverte aux opportunités de stage et d'alternance , aux collaborations autour de projets Data et aux échanges avec des professionnels de l'écosystème Data.
 
 📧 **Email:** [jenistarmakoudjou3@gmail.com](mailto\:jenistarmakoudjou3@gmail.com)
 
