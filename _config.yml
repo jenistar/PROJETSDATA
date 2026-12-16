@@ -1,27 +1,46 @@
 
+# ==========================================
+# JENISTAR MAKOUNDJOU - PORTFOLIO DATA
+# GITHUB PAGES / JEKYLL
+# ==========================================
+
 title: "Jenistar Makoudjou | Portfolio Data"
 author: "Jenistar Makoudjou"
-logo: photo pro.jpeg
-description: "Data Analyst | Business Intelligence | Data Engineering"
 
-url: "https://jenistar.github.io/PROJETSDATA/"
-baseurl: "PROJETSDATA"
+description: >-
+  Portfolio professionnel de Jenistar Makoudjou.
+  Data Analyst, Business Intelligence et Data Engineering.
+  Découvrez mes projets en Python, SQL, Power BI et Machine Learning.
 
+email: "jenistarmakoudjou3@gmail.com"
+
+# GitHub Pages
+url: "https://jenistar.github.io"
+baseurl: "/PROJETSDATA"
+
+# Langue
 lang: fr
+
+# Thème
 theme: minima
 
+# Génération du site
 markdown: kramdown
 highlighter: rouge
+permalink: /:categories/:title/
 
+# SEO
+plugins:
+  - jekyll-seo-tag
+
+# Navigation
 header_pages:
   - projects.md
   - about.md
 
-plugins:
-  - jekyll-seo-tag
-
+# Fichiers exclus du site généré
 exclude:
   - Gemfile
   - Gemfile.lock
-  - node_modules
-  - vendor
+  - vendor/
+  - node_modules/
