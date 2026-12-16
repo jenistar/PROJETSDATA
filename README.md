@@ -26,8 +26,7 @@ Je travaille notamment avec **SQL, Python et Power BI**, de la collecte et du ne
 | **Development**           | Python, JavaScript, Node.js, Express.js               |
 | **Tools & Methods**       | Git, GitHub, Postman, pytest, mypy, Agile /&#x20;     |
 
-| Scrum |
-| ----- |
+
 
 ---
 
