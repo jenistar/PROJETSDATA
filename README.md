@@ -162,7 +162,7 @@ Projet collaboratif autour d'une application de gestion de stock avec interfaces
 
 ## 🤝 Let's Connect!
 
-Je suis ouverte aux opportunités de stage et d'alternance , aux collaborations autour de projets Data et aux échanges avec des professionnels de l'écosystème Data.
+Je suis ouverte aux opportunités de stages et d'alternances , aux collaborations autour de projets Data et aux échanges avec des professionnels de l'écosystème Data.
 
 📧 **Email:** [jenistarmakoudjou3@gmail.com](mailto\:jenistarmakoudjou3@gmail.com)
 
